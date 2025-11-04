@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Recommendation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎬 Movie Recommendation System</h1>
+    
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search for a movie...">
+      <select id="genreSelect">
+        <option value="all">All Genres</option>
+        <option value="Action">Action</option>
+        <option value="Comedy">Comedy</option>
+        <option value="Romance">Romance</option>
+        <option value="Sci-Fi">Sci-Fi</option>
+      </select>
+      <button onclick="recommendMovies()">Recommend</button>
+    </div>
+
+    <div id="movieList" class="movie-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
